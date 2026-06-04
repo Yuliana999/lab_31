@@ -1,0 +1,119 @@
+/* CourseCard.module.css */
+
+.card {
+  border-radius: 10px;
+  padding: 16px;
+  border: 2px solid transparent;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cardList {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.cardList:hover {
+  transform: translateX(4px);
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Border color based on price */
+.free {
+  border-color: #10b981;
+}
+
+.paid {
+  border-color: #e03bf6;
+}
+
+/* Background gradients based on level */
+.levelBeginner {
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+}
+
+.levelIntermediate {
+  background: linear-gradient(135deg, #fef9c3, #fde68a);
+}
+
+.levelAdvanced {
+  background: linear-gradient(135deg, #fce7f3, #fbcfe8);
+}
+
+/* New course animation */
+.new {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(224, 59, 246, 0.3); }
+  70% { box-shadow: 0 0 0 8px rgba(224, 59, 246, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(224, 59, 246, 0); }
+}
+
+/* Badges */
+.badges {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.cardList .badges {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.badgeFree {
+  background-color: #10b981;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.badgeNew {
+  background-color: #f59e0b;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+  flex: 1;
+}
+
+.info {
+  font-size: 13px;
+  color: #4b5563;
+  margin: 3px 0;
+}
+
+.cardList .title {
+  margin: 0;
+  font-size: 15px;
+}
+
+.cardList .info {
+  margin: 0;
+  white-space: nowrap;
+}
